@@ -1,7 +1,7 @@
-##Welcome to the network_project wiki!
+Welcome to the network_project wiki!
 
-#Meeting Date
-11/6
+##Meeting Date
+11/6/n
 11/8
 11/12
 11/15
